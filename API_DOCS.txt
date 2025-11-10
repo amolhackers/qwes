@@ -1,0 +1,7 @@
+Simple REST API endpoints:
+- GET /api/products.php?limit=50&q=search  (X-API-KEY header required)
+- GET /api/orders.php?id=123  (view)  (X-API-KEY)
+- POST /api/orders.php  JSON {id:123, status:'paid'} (X-API-KEY)
+- POST /api/inventory.php  JSON {product_id:1, variant_id:2, stock:10} (X-API-KEY)
+- POST /api/telegram_cmd.php  JSON {cmd:'latest_orders'} (X-API-KEY)
+Use TELEGRAM_BOT_TOKEN as X-API-KEY for quick Telegram integration, or create api_tokens in admin panel.

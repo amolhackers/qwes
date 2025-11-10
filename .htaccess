@@ -1,0 +1,6 @@
+
+RewriteEngine on
+RewriteCond %{HTTP_HOST} ^as\-system\.ir$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.as\-system\.ir$
+RewriteRule ^public_html\/index1\.php$ "http\:\/\/as\-system\.ir\/" [R=301,L]
+
